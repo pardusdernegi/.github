@@ -1,1 +1,1 @@
-# .github
+# Pardus Kullanıcıları Derneği Git Reposu
